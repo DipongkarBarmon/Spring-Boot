@@ -88,3 +88,20 @@ DI -> Dependency Injection
 1.@Configuration -> is used to define the configuration of the project
 2.@ComponentScan -> is used to scan the components of the project
 3.@EnableAutoConfiguration -> is used to enable the auto configuration of the project
+
+
+API -> Application programming interface
+
+meaning of REST API -> Representational State Transfer API
+
+it is a stateless protocol
+
+it is a client server protocol
+
+it is a cacheable protocol
+
+it is a layered protocol
+
+it is a uniform interface protocol
+
+it is a code on demand protocol
